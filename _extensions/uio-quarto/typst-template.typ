@@ -59,12 +59,17 @@
     weight: "regular",
     fill: rgb("#202124"),
   )
-  show heading.where(level: 2): set text(
-    font: "Nimbus Sans",
-    size: 13pt,
-    weight: "semibold",
-    fill: rgb("#30343a"),
-  )
+  // Start each chapter (level-2 heading) on a fresh page.
+  show heading.where(level: 2): it => {
+    pagebreak(weak: true)
+    set text(
+      font: "Nimbus Sans",
+      size: 13pt,
+      weight: "semibold",
+      fill: rgb("#30343a"),
+    )
+    it
+  }
   show heading.where(level: 3): set text(
     font: "Nimbus Sans",
     size: 11pt,
