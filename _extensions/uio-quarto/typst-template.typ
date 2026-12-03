@@ -106,11 +106,11 @@
 
     // Velg UiOs offisielle logo etter Quarto-feltet lang.
     let logo = if lang.starts-with("en") {
-      "/_extensions/uio-quarto/assets/uio-fp-navn-eng.pdf"
+      "uio-fp-navn-eng.pdf"
     } else if lang.starts-with("nn") {
-      "/_extensions/uio-quarto/assets/uio-fp-navn-nn.png"
+      "uio-fp-navn-nn.png"
     } else {
-      "/_extensions/uio-quarto/assets/uio-fp-navn-bm.png"
+      "uio-fp-navn-bm.png"
     }
     place(top + left, dx: 0mm, dy: 0mm)[
       #image(logo, height: logo_høyde)
@@ -175,7 +175,7 @@
     ]
 
     place(bottom + right, dx: 0mm, dy: 0mm)[
-      #image("/_extensions/uio-quarto/assets/uio-fp-segl.pdf", width: segl_størrelse)
+      #image("uio-fp-segl.pdf", width: segl_størrelse)
     ]
     if date != none {
       place(bottom + left, dx: 0mm, dy: 0mm)[
