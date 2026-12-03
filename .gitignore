@@ -5,3 +5,7 @@ _output/
 **/*.quarto_ipynb
 
 /_*.local
+
+_extensions/christopherkenny/
+
+uio-*
