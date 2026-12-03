@@ -14,7 +14,7 @@ Når du har gjort det må du velge det øverst i Quarto-fila di, som dette:
 
 ```yaml
 format:
-  uio-paper-typst: default
+  uio-quarto-typst: default
 ```
 
 ## INNSTILLINGER

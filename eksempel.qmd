@@ -1,6 +1,6 @@
 ---
 format:
-  uio-paper-typst: default
+  uio-quarto-typst: default
 
 # Standard Quarto-variabler
 title: "Et eksempel på en UiO-grå oppgave"
