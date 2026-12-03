@@ -1,4 +1,4 @@
-# UiO-QUARTO
+# UiO Quarto
 
 Denne Quarto-utvidelsen er for deg som skal skrive en semester-, bachelor- eller masteroppgave på UiO i Quarto og vil ha en rask og grei `pdf`-fil når du er ferdig. Prosjektet starta som et forsøk på å oversette [LaTeX-malen til UiO](https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/), men alle feil og avvik fra den er mine.
 

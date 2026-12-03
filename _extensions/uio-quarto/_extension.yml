@@ -1,4 +1,4 @@
-title: UiO Paper
+title: UiO Quarto
 author: nilsnerhus
 version: "0.1.0"
 quarto-required: ">=1.9.0"
@@ -8,11 +8,6 @@ contributes:
       forside: true
       toc: false
       number-sections: true
-      format-resources:
-        - assets/uio-fp-navn-bm.png
-        - assets/uio-fp-navn-nn.png
-        - assets/uio-fp-navn-eng.pdf
-        - assets/uio-fp-segl.pdf
       template-partials:
         - typst-template.typ
         - typst-show.typ

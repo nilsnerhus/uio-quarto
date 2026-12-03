@@ -2,7 +2,7 @@
 // Quarto-feltene title, subtitle, author, date og lang beholdes.
 // Quarto-feltet author beholdes; verdiene normaliseres til Typsts navneformat.
 
-#let uio-paper(
+#let uio-quarto(
   body,
 
   // quartos innebygde verdier, som jeg uansett må ha med videre
@@ -53,23 +53,23 @@
 
   set heading(numbering: section_numbering)
 
-  show heading.where(level: 1): set text(
-    font: "Nimbus Sans",
-    size: 17pt,
-    weight: "regular",
-    fill: rgb("#202124"),
-  )
-  // Start each chapter (level-2 heading) on a fresh page.
-  show heading.where(level: 2): it => {
+  // Start each chapter (level-1 heading) on a fresh page.
+  show heading.where(level: 1): it => {
     pagebreak(weak: true)
     set text(
       font: "Nimbus Sans",
-      size: 13pt,
-      weight: "semibold",
-      fill: rgb("#30343a"),
+      size: 17pt,
+      weight: "regular",
+      fill: rgb("#202124"),
     )
     it
   }
+  show heading.where(level: 2): set text(
+    font: "Nimbus Sans",
+    size: 13pt,
+    weight: "semibold",
+    fill: rgb("#30343a"),
+  )
   show heading.where(level: 3): set text(
     font: "Nimbus Sans",
     size: 11pt,
@@ -106,11 +106,11 @@
 
     // Velg UiOs offisielle logo etter Quarto-feltet lang.
     let logo = if lang.starts-with("en") {
-      "uio-fp-navn-eng.pdf"
+      "/_extensions/uio-quarto/assets/uio-fp-navn-eng.pdf"
     } else if lang.starts-with("nn") {
-      "uio-fp-navn-nn.png"
+      "/_extensions/uio-quarto/assets/uio-fp-navn-nn.png"
     } else {
-      "uio-fp-navn-bm.png"
+      "/_extensions/uio-quarto/assets/uio-fp-navn-bm.png"
     }
     place(top + left, dx: 0mm, dy: 0mm)[
       #image(logo, height: logo_høyde)
@@ -175,7 +175,7 @@
     ]
 
     place(bottom + right, dx: 0mm, dy: 0mm)[
-      #image("uio-fp-segl.pdf", width: segl_størrelse)
+      #image("/_extensions/uio-quarto/assets/uio-fp-segl.pdf", width: segl_størrelse)
     ]
     if date != none {
       place(bottom + left, dx: 0mm, dy: 0mm)[

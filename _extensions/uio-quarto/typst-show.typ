@@ -1,4 +1,4 @@
-#show: uio-paper.with(
+#show: uio-quarto.with(
   // Quarto-standardfeltene beholdes med de opprinnelige navnene.
 $if(title)$
   title: [$title$],
